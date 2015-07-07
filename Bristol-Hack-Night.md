@@ -6,5 +6,5 @@ Anyway, the agenda for tonight (07/07/2015):
 
 - [x] When no services are returned, explain that buses and composite routes aren't supported yet, rather than just saying "No services found"
 - [x] Set up a test framework
-- [ ] Sort out the 'undefined' arrival time (#15)
+- [x] Sort out the 'undefined' arrival time (#15)
 - [ ] Start looking at using Jade to render the routes (#20)
