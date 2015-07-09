@@ -1,0 +1,2 @@
+- 5,000 requests per hour
+- 5,000,000 requests per month
