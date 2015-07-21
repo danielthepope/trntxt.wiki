@@ -12,7 +12,7 @@ Anyway, here are my plans for these evenings:
 
 ## 21/07/2015
 
-- [ ] Have a look at the [csv-string](https://libraries.io/npm/csv-string) library to load the stations synchronously using fs.readFileSync() and sending the output to csv-string. Make sure this library can deal with commas inside quotes (*might want to add a test to verify this*).
+- [x] Have a look at the [csv-string](https://libraries.io/npm/csv-string) library to load the stations synchronously using fs.readFileSync() and sending the output to csv-string. Make sure this library can deal with commas inside quotes (*might want to add a test to verify this*).
 
 > `"Heathrow Airport Terminals 1, 2 and 3",HXX` should become `{"stationName":"Heathrow Airport Terminals 1, 2 and 3","stationCode":"HXX"}`
 
