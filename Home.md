@@ -8,3 +8,4 @@
 - [Accessing Azure settings from Node](http://blog.syntaxc4.net/post/2012/07/26/accessing-app-settings-configured-in-microsoft-azure-web-sites-using-php-and-node-js.aspx)
 - [Chai docs](http://chaijs.com/api/bdd/)
 - [Mocha](http://mochajs.org/)
+- [Jade reference](http://jade-lang.com/reference/)
