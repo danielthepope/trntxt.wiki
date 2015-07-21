@@ -4,14 +4,19 @@ I'll try and keep this page updated with stuff I plan on doing. *Try* being the 
 
 Anyway, here are my plans for these evenings:
 
-## 21/07/2015
+## 18/08/2015
+
+- [ ] Redo the layout of the routes in Jade. They can be much prettier and in fewer lines if you look at the [Jade reference](http://jade-lang.com/reference/)
+- [ ] Add 'Did you mean?' results [#23](https://github.com/danielthepope/trntxt/issues/23)
+
+## ~~21/07/2015~~
 
 - [x] Have a look at the [csv-string](https://libraries.io/npm/csv-string) library to load the stations synchronously using fs.readFileSync() and sending the output to csv-string. Make sure this library can deal with commas inside quotes (*might want to add a test to verify this*).
 
 > `"Heathrow Airport Terminals 1, 2 and 3",HXX` should become `{"stationName":"Heathrow Airport Terminals 1, 2 and 3","stationCode":"HXX"}`
 
 - [x] Set up Travis Git Hook with Gitter
-- [ ] Use Jade to render the routes ([#20](https://github.com/danielthepope/trntxt/issues/20))
+- [x] Use Jade to render the routes ([#20](https://github.com/danielthepope/trntxt/issues/20)) *Finished after the evening*
 
 ## ~~07/07/2015~~
 
