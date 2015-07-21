@@ -2,9 +2,19 @@ Development of trntxt happens mostly during hack nights run by [CodeHub Bristol]
 
 I'll try and keep this page updated with stuff I plan on doing. *Try* being the important word there - I'll probably forget about it next time.
 
-Anyway, the agenda for tonight (07/07/2015):
+Anyway, here are my plans for these evenings:
+## ~~07/07/2015~~
 
 - [x] When no services are returned, explain that buses and composite routes aren't supported yet, rather than just saying "No services found"
 - [x] Set up a test framework
-- [x] Sort out the 'undefined' arrival time (#15)
-- [ ] Start looking at using Jade to render the routes (#20)
+- [x] Sort out the 'undefined' arrival time ([#15](https://github.com/danielthepope/trntxt/issues/15))
+- [ ] Start looking at using Jade to render the routes ([#20](https://github.com/danielthepope/trntxt/issues/20))
+
+## 21/07/2015
+
+- [ ] Have a look at the [csv-string](https://libraries.io/npm/csv-string) library to load the stations synchronously using fs.readFileSync() and sending the output to csv-string. Make sure this library can deal with commas inside quotes (*might want to add a test to verify this*).
+
+> `"Heathrow Airport Terminals 1, 2 and 3",HXX` should become `{"stationName":"Heathrow Airport Terminals 1, 2 and 3","stationCode":"HXX"}`
+
+- [ ] Set up Travis Git Hook with Gitter
+- [ ] Use Jade to render the routes ([#20](https://github.com/danielthepope/trntxt/issues/20))
