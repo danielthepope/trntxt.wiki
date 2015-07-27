@@ -6,7 +6,6 @@ Anyway, here are my plans for these evenings:
 
 ## 18/08/2015
 
-- [ ] Redo the layout of the routes in Jade. They can be much prettier and in fewer lines if you look at the [Jade reference](http://jade-lang.com/reference/)
 - [ ] Add 'Did you mean?' results [#23](https://github.com/danielthepope/trntxt/issues/23)
 
 ## ~~21/07/2015~~
