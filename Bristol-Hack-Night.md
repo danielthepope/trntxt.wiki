@@ -4,9 +4,17 @@ I'll try and keep this page updated with stuff I plan on doing. *Try* being the 
 
 Anyway, here are my plans for these evenings:
 
-## 18/08/2015
+## 10/11/2015
 
-- [ ] Add 'Did you mean?' results [#23](https://github.com/danielthepope/trntxt/issues/23)
+I'm fairly sure I've been to quite a few hack nights since mid-August...
+
+- [ ] Replace `json-pretty` library with `JSON.stringify(obj,undefined,2)`
+- [ ] Suggest a licence for `json-pretty`
+- [ ] Save NRE responses to Mongo
+
+## ~~18/08/2015~~
+
+- [x] Add 'Did you mean?' results [#23](https://github.com/danielthepope/trntxt/issues/23)
 
 ## ~~21/07/2015~~
 
