@@ -1,6 +1,6 @@
 # Development resources
 
-- [Station code CSV](http://www.nationalrail.co.uk/static/documents/content/station_codes.csv)
+- [Station code list](https://www.nationalrail.co.uk/stations_destinations/48541.aspx) (updated in 2020)
 - [New railway stations](http://trundleage.co.uk/about/reopened-railway-stations/)
 - [Node SOAP client](https://github.com/vpulim/node-soap)
 - [Tom's Open Rail Data slides](https://speakerdeck.com/tomlane/open-rail-data-an-overview)
